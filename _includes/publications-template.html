@@ -161,6 +161,11 @@
 
   <div class="publication-item{% if pub.featured %} featured{% endif %}" id="{{ pub.id }}"
     data-tags="{{ pub_tag_slugs }}">
+    {% if pub.video and pub.video != empty %}
+    <div class="publication-thumb"><video src="{{ pub.video }}" poster="{{ pub.thumbnail }}" autoplay loop muted playsinline preload="metadata"></video></div>
+    {% elsif pub.thumbnail and pub.thumbnail != empty %}
+    <div class="publication-thumb"><img src="{{ pub.thumbnail }}" alt="{{ pub.title }}" loading="lazy"></div>
+    {% endif %}
     <div class="publication-header">
       {% if pub.venue_short %}
       <div class="publication-venue-badge">{{ pub.venue_short }}</div>

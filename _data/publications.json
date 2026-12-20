@@ -35,7 +35,9 @@
             "note": "Published",
             "acceptance_rate": "",
             "citation": "",
-            "selected_order": 2
+            "selected_order": 2,
+            "thumbnail": "/images/papers/ff3r.jpg",
+            "video": ""
         },
         {
             "id": "sat3r-2026",
@@ -72,7 +74,9 @@
             "note": "Published",
             "acceptance_rate": "",
             "citation": "",
-            "selected_order": 3
+            "selected_order": 3,
+            "thumbnail": "/images/papers/sat3r.jpg",
+            "video": ""
         },
         {
             "id": "flexmap-2026",
@@ -112,7 +116,47 @@
             "note": "arXiv preprint",
             "acceptance_rate": "",
             "citation": "R. Wang, C. Zhou, A. Salarpour, X. Liu, Z. Cheng, F. Luo, M. D. Pesé, and S. Huang, \"FlexMap: Robust HD Map Construction under Flexible Camera Configurations,\" arXiv preprint arXiv:2601.22376, 2026.",
-            "selected_order": 1
+            "selected_order": 1,
+            "thumbnail": "/images/papers/flexmap.jpg",
+            "video": ""
+        },
+        {
+            "proceedings": "Proceedings of ICLR 2027",
+            "month": "",
+            "url": "",
+            "doi": "",
+            "address": "",
+            "pages": "",
+            "pdf_url": "",
+            "slides_url": "",
+            "code_url": "",
+            "abstract": "",
+            "featured": true,
+            "award": "",
+            "acceptance_rate": "",
+            "citation": "",
+            "id": "scope4d-2027",
+            "title": "SCOPE-4D: Endoscopic 4D Geometry Foundation Models",
+            "authors": "Chaoyi Zhou, Run Wang, et al.",
+            "venue": "International Conference on Learning Representations (ICLR)",
+            "venue_short": "ICLR",
+            "date": "2027-01-01",
+            "year": "2027",
+            "type": "conference",
+            "status": "accepted",
+            "bibtex_key": "zhou2027scope4d",
+            "tags": [
+                "3d computer vision"
+            ],
+            "keywords": [
+                "4D reconstruction",
+                "endoscopy",
+                "geometry foundation models"
+            ],
+            "note": "Accepted",
+            "selected_order": 4,
+            "thumbnail": "/images/papers/scope4d.jpg",
+            "video": "/images/papers/scope4d.mp4"
         },
         {
             "id": "infocom-2026",
@@ -149,7 +193,9 @@
             "note": "Accepted",
             "acceptance_rate": "329/1740 (18.91%)",
             "citation": "",
-            "selected_order": 4
+            "selected_order": 5,
+            "thumbnail": "",
+            "video": ""
         },
         {
             "id": "mapp-2025",
@@ -196,7 +242,9 @@
             "note": "Accepted",
             "acceptance_rate": "81/326 (24.8%)",
             "citation": "R. Wang, Z. Herman, M. Brocanelli and X. Wang, \"Mapp: Predictive UI View Pre-Caching for Improving the Responsiveness of Mobile Apps,\" 2025 IEEE/ACM 33rd International Symposium on Quality of Service (IWQoS), Gold Coast, Australia, 2025, pp. 1-10, doi: 10.1109/IWQoS65803.2025.11265768.",
-            "selected_order": 5
+            "selected_order": 6,
+            "thumbnail": "",
+            "video": ""
         },
         {
             "proceedings": "Proceedings of NeurIPS 2026",
@@ -231,7 +279,9 @@
                 "language priors"
             ],
             "note": "Accepted",
-            "selected_order": 6
+            "selected_order": 7,
+            "thumbnail": "",
+            "video": ""
         },
         {
             "proceedings": "Proceedings of BMVC 2026",
@@ -266,7 +316,9 @@
                 "vision-language models"
             ],
             "note": "Accepted",
-            "selected_order": 7
+            "selected_order": 8,
+            "thumbnail": "",
+            "video": ""
         },
         {
             "proceedings": "",
@@ -301,7 +353,9 @@
                 "adversarial prompts"
             ],
             "note": "arXiv preprint",
-            "selected_order": 8
+            "selected_order": 9,
+            "thumbnail": "",
+            "video": ""
         }
     ]
 }

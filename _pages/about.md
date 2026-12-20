@@ -49,10 +49,15 @@ redirect_from:
 
 ## Selected Publications
 {% assign featured_pubs = site.data.publications.publications | where: "featured", true | sort: "selected_order" %}
+<div class="selpub">
 {% for pub in featured_pubs %}
 {% assign styled_authors = pub.authors | replace: "Run Wang", "<span class='name-underline'>Run Wang</span>" %}
-* **{{ pub.title }}**. {{ styled_authors }}. <span class="conference-highlight">{{ pub.venue_short | default: pub.venue }}</span>, {{ pub.year }}{% if pub.acceptance_rate and pub.acceptance_rate != "" %} (Acceptance Rate: {{ pub.acceptance_rate }}){% endif %}{% if pub.url and pub.url != "" %}. [Link]({{ pub.url }}){% endif %}
+<div class="selpub__item">
+<div class="selpub__media">{% if pub.video != "" and pub.video %}<video src="{{ pub.video }}" poster="{{ pub.thumbnail }}" autoplay loop muted playsinline preload="metadata"></video>{% elsif pub.thumbnail != "" and pub.thumbnail %}<img src="{{ pub.thumbnail }}" alt="{{ pub.title }}" loading="lazy">{% else %}<span class="selpub__ph">{{ pub.venue_short }}</span>{% endif %}</div>
+<div class="selpub__text"><strong>{{ pub.title }}</strong>. {{ styled_authors }}{% assign a_end = pub.authors | slice: -1 %}{% unless a_end == "." %}.{% endunless %} <span class="conference-highlight">{{ pub.venue_short | default: pub.venue }}</span>, {{ pub.year }}{% if pub.acceptance_rate and pub.acceptance_rate != "" %} (Acceptance Rate: {{ pub.acceptance_rate }}){% endif %}{% if pub.url and pub.url != "" %}. <a href="{{ pub.url }}">Link</a>{% endif %}</div>
+</div>
 {% endfor %}
+</div>
 
 ## Research Experience Snapshot
 {% assign research_items = site.data.cv.research | sort: "startDate" | reverse %}
