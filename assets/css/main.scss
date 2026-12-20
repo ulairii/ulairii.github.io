@@ -118,6 +118,50 @@
   border-bottom: 1px solid #e3e8ee;
 }
 
+.selpub__item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #e3e8ee;
+}
+
+.selpub__media {
+  flex: 0 0 150px;
+  width: 150px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #e3e8ee;
+  background: #fff;
+}
+
+.selpub__media img,
+.selpub__media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.selpub__ph {
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  color: #8a9096;
+}
+
+.selpub__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .selpub__item { flex-direction: column; align-items: flex-start; }
+  .selpub__media { width: 100%; flex-basis: auto; }
+}
+
 .academic-edu__item:last-child {
   border-bottom: 0;
   margin-bottom: 0.2rem;
@@ -175,6 +219,8 @@ html[data-theme="dark"] {
     background: rgba(14, 161, 197, 0.22);
   }
   .academic-edu__item { border-bottom-color: #5a5f64; }
+  .selpub__item { border-bottom-color: #5a5f64; }
+  .selpub__media { border-color: #5a5f64; }
   .academic-edu__place,
   .academic-edu__detail { color: #c5c9cc; }
   .academic-edu__place::before { color: #8a9096; }
