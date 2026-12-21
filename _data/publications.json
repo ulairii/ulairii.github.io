@@ -37,7 +37,8 @@
             "citation": "",
             "selected_order": 2,
             "thumbnail": "/images/papers/ff3r_poster.jpg",
-            "video": "/images/papers/ff3r.mp4"
+            "video": "/images/papers/ff3r.mp4",
+            "video_hd": "/images/papers/ff3r_hd.mp4"
         },
         {
             "id": "sat3r-2026",
@@ -76,7 +77,8 @@
             "citation": "",
             "selected_order": 3,
             "thumbnail": "/images/papers/sat3r.jpg",
-            "video": ""
+            "video": "",
+            "video_hd": ""
         },
         {
             "id": "flexmap-2026",
@@ -118,7 +120,8 @@
             "citation": "R. Wang, C. Zhou, A. Salarpour, X. Liu, Z. Cheng, F. Luo, M. D. Pesé, and S. Huang, \"FlexMap: Robust HD Map Construction under Flexible Camera Configurations,\" arXiv preprint arXiv:2601.22376, 2026.",
             "selected_order": 1,
             "thumbnail": "/images/papers/flexmap.jpg",
-            "video": ""
+            "video": "",
+            "video_hd": ""
         },
         {
             "proceedings": "Proceedings of ICLR 2027",
@@ -156,7 +159,8 @@
             "note": "Accepted",
             "selected_order": 4,
             "thumbnail": "/images/papers/scope4d.jpg",
-            "video": "/images/papers/scope4d.mp4"
+            "video": "/images/papers/scope4d.mp4",
+            "video_hd": "/images/papers/scope4d_hd.mp4"
         },
         {
             "id": "infocom-2026",
@@ -195,7 +199,8 @@
             "citation": "",
             "selected_order": 5,
             "thumbnail": "/images/papers/netdrain_poster.jpg",
-            "video": "/images/papers/netdrain.mp4"
+            "video": "/images/papers/netdrain.mp4",
+            "video_hd": "/images/papers/netdrain_hd.mp4"
         },
         {
             "id": "mapp-2025",
@@ -244,7 +249,8 @@
             "citation": "R. Wang, Z. Herman, M. Brocanelli and X. Wang, \"Mapp: Predictive UI View Pre-Caching for Improving the Responsiveness of Mobile Apps,\" 2025 IEEE/ACM 33rd International Symposium on Quality of Service (IWQoS), Gold Coast, Australia, 2025, pp. 1-10, doi: 10.1109/IWQoS65803.2025.11265768.",
             "selected_order": 6,
             "thumbnail": "/images/papers/mapp_poster.jpg",
-            "video": "/images/papers/mapp.mp4"
+            "video": "/images/papers/mapp.mp4",
+            "video_hd": "/images/papers/mapp_hd.mp4"
         },
         {
             "proceedings": "Proceedings of NeurIPS 2026",
@@ -281,7 +287,8 @@
             "note": "Accepted",
             "selected_order": 7,
             "thumbnail": "",
-            "video": ""
+            "video": "",
+            "video_hd": ""
         },
         {
             "proceedings": "Proceedings of BMVC 2026",
@@ -318,7 +325,8 @@
             "note": "Accepted",
             "selected_order": 8,
             "thumbnail": "",
-            "video": ""
+            "video": "",
+            "video_hd": ""
         },
         {
             "proceedings": "",
@@ -355,7 +363,8 @@
             "note": "arXiv preprint",
             "selected_order": 9,
             "thumbnail": "/images/papers/adsd.jpg",
-            "video": ""
+            "video": "",
+            "video_hd": ""
         }
     ]
 }

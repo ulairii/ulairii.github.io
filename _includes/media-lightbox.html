@@ -1,0 +1,39 @@
+<style>
+.zoomable { cursor: zoom-in; }
+.mlb { position: fixed; inset: 0; z-index: 10000; display: none; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.86); }
+.mlb.is-open { display: flex; }
+.mlb__body { max-width: 94vw; max-height: 90vh; }
+.mlb__body video, .mlb__body img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; background: #fff; box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5); }
+.mlb__body video { background: #000; }
+.mlb__close { position: absolute; top: 12px; right: 18px; font-size: 34px; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer; }
+</style>
+<div class="mlb" id="mlb" role="dialog" aria-modal="true" aria-label="Enlarged figure">
+  <button class="mlb__close" type="button" aria-label="Close">&times;</button>
+  <div class="mlb__body" id="mlb-body"></div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('mlb');
+  var body = document.getElementById('mlb-body');
+  function close() {
+    box.classList.remove('is-open');
+    body.innerHTML = '';
+  }
+  function open(el) {
+    var video = el.getAttribute('data-video');
+    var img = el.getAttribute('data-img');
+    if (video) {
+      body.innerHTML = '<video src="' + video + '" poster="' + (img || '') + '" controls autoplay loop muted playsinline></video>';
+    } else if (img) {
+      body.innerHTML = '<img src="' + img + '" alt="">';
+    } else { return; }
+    box.classList.add('is-open');
+  }
+  document.addEventListener('click', function (e) {
+    var z = e.target.closest ? e.target.closest('.zoomable') : null;
+    if (z) { e.preventDefault(); open(z); return; }
+    if (box.classList.contains('is-open') && !e.target.closest('.mlb__body video, .mlb__body img')) close();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>

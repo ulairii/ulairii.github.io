@@ -53,7 +53,7 @@ redirect_from:
 {% for pub in featured_pubs %}
 {% assign styled_authors = pub.authors | replace: "Run Wang", "<span class='name-underline'>Run Wang</span>" %}
 <div class="selpub__item">
-<div class="selpub__media">{% if pub.video != "" and pub.video %}<video src="{{ pub.video }}" poster="{{ pub.thumbnail }}" autoplay loop muted playsinline preload="metadata"></video>{% elsif pub.thumbnail != "" and pub.thumbnail %}<img src="{{ pub.thumbnail }}" alt="{{ pub.title }}" loading="lazy">{% else %}<span class="selpub__ph">{{ pub.venue_short }}</span>{% endif %}</div>
+<div class="selpub__media{% if pub.thumbnail != "" and pub.thumbnail %} zoomable{% endif %}"{% if pub.thumbnail != "" and pub.thumbnail %} data-video="{{ pub.video_hd | default: pub.video }}" data-img="{{ pub.thumbnail }}"{% endif %}>{% if pub.video != "" and pub.video %}<video src="{{ pub.video }}" poster="{{ pub.thumbnail }}" autoplay loop muted playsinline preload="metadata"></video>{% elsif pub.thumbnail != "" and pub.thumbnail %}<img src="{{ pub.thumbnail }}" alt="{{ pub.title }}" loading="lazy">{% else %}<span class="selpub__ph">{{ pub.venue_short }}</span>{% endif %}</div>
 <div class="selpub__text"><strong>{{ pub.title }}</strong>. {{ styled_authors }}{% assign a_end = pub.authors | slice: -1 %}{% unless a_end == "." %}.{% endunless %} <span class="conference-highlight">{{ pub.venue_short | default: pub.venue }}</span>, {{ pub.year }}{% if pub.acceptance_rate and pub.acceptance_rate != "" %} (Acceptance Rate: {{ pub.acceptance_rate }}){% endif %}{% if pub.url and pub.url != "" %}. <a href="{{ pub.url }}">Link</a>{% endif %}</div>
 </div>
 {% endfor %}
@@ -83,6 +83,7 @@ redirect_from:
 {% endfor %}
 
 {% include visitor-map.html %}
+{% include media-lightbox.html %}
 
 ## Collaboration
 I welcome research collaborations in 3D computer vision, autonomous-driving security, and mobile/edge computing. If our interests overlap, please email me at [runw@clemson.edu](mailto:runw@clemson.edu).
